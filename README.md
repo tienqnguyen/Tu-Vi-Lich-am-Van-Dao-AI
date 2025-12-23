@@ -8,6 +8,9 @@
 **Vận Mệnh Đồ** là ứng dụng huyền học phương Đông hiện đại, kết hợp tinh hoa giữa thuật số cổ xưa (Tử Vi, Bát Tự, Lịch Pháp) và sức mạnh trí tuệ nhân tạo (Gemini AI). Ứng dụng mang đến cái nhìn sâu sắc về vận mệnh và nhịp sống âm dương cho người Việt.
 
 ---
+<img width="2061" height="1620" alt="image" src="https://github.com/user-attachments/assets/d445baab-7515-4885-87a3-4429a4cd0fb7" />
+<img width="2327" height="1387" alt="image" src="https://github.com/user-attachments/assets/ba1f93d0-edb9-49c5-be33-496e667e198d" />
+
 
 ## ✨ Tính Năng Nổi Bật
 
