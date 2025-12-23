@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vận Mệnh Đồ - Tuyệt Tác Huyền Học</title>
+        
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://8a5.com/">
+    <meta property="og:title" content="DevToolkit - Free Developer Utilities & Global Tech Trends | All-in-One Developer Platform">
+    <meta property="og:description" content="Access 50+ free developer utilities for encoding, formatting, testing, and more. Explore real-time global technology trends from 40+ countries, trending videos, and RSS feeds from 45+ countries. No signup required.">
+    <meta property="og:image" content="https://8a5.com/og-image.jpg">
+    <meta property="og:site_name" content="DevToolkit">
+    <meta property="og:locale" content="en_US">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700;800&family=Charm:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-deep: #050508;
+            --accent-primary: #fde68a;
+            --accent-soft: rgba(253, 230, 138, 0.15);
+            --glow-color: rgba(253, 230, 138, 0.3);
+            --text-main: #fef3c7;
+            --glass-bg: rgba(255, 255, 255, 0.02);
+            --glass-border: rgba(255, 255, 255, 0.08);
+            --input-bg: rgba(0, 0, 0, 0.6);
+        }
+
+        [data-theme='gemini'] {
+            --bg-deep: #02040a;
+            --accent-primary: #60a5fa;
+            --accent-soft: rgba(96, 165, 250, 0.15);
+            --glow-color: rgba(37, 99, 235, 0.4);
+            --text-main: #e0f2fe;
+        }
+        [data-theme='mystic'] {
+            --bg-deep: #0c0414;
+            --accent-primary: #c084fc;
+            --accent-soft: rgba(192, 132, 252, 0.15);
+            --glow-color: rgba(147, 51, 234, 0.4);
+            --text-main: #f5f3ff;
+        }
+        [data-theme='golden'] {
+            --bg-deep: #0c0a09;
+            --accent-primary: #fbbf24;
+            --accent-soft: rgba(251, 191, 36, 0.15);
+            --glow-color: rgba(217, 119, 6, 0.4);
+            --text-main: #fffbeb;
+        }
+        [data-theme='crimson'] {
+            --bg-deep: #0f0505;
+            --accent-primary: #f87171;
+            --accent-soft: rgba(248, 113, 113, 0.15);
+            --glow-color: rgba(220, 38, 38, 0.4);
+            --text-main: #fef2f2;
+        }
+        [data-theme='celestial'] {
+            --bg-deep: #EDFFF0;
+            --accent-primary: #3291B6;
+            --accent-soft: rgba(30, 64, 175, 0.1);
+            --glow-color: rgba(30, 64, 175, 0.1);
+            --text-main: #0f172a;
+            --glass-bg: rgba(255, 255, 245, 0.1);
+            --glass-border: rgba(116, 255, 0, 0.12);
+            --input-bg: #FBEFEF;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-deep);
+            color: var(--text-main);
+            overflow-x: hidden;
+            min-height: 100vh;
+            transition: background-color 0.8s ease;
+        }
+
+        .font-traditional { font-family: 'Playfair Display', serif; }
+        .font-calligraphy { font-family: 'Charm', cursive; }
+        
+        #bg-canvas {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .glass {
+            background: var(--glass-bg);
+            backdrop-filter: blur(30px) saturate(180%);
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.3);
+        }
+
+        .input-3d {
+            background: var(--input-bg);
+            border: 1px solid var(--glass-border);
+            color: var(--text-main);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .input-3d:focus {
+            transform: translateY(-2px);
+            border-color: var(--accent-primary);
+            box-shadow: 0 10px 30px -5px var(--glow-color);
+        }
+
+        .text-glow-dynamic {
+            background: linear-gradient(to bottom, var(--text-main) 20%, var(--accent-primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 15px var(--glow-color));
+        }
+
+        .theme-accent-text { color: var(--accent-primary); transition: color 0.5s ease; }
+        .theme-accent-bg { background-color: var(--accent-primary); transition: background-color 0.5s ease; }
+
+        .animate-reveal {
+            animation: reveal 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            opacity: 0;
+            transform: translateY(40px);
+        }
+        @keyframes reveal { to { opacity: 1; transform: translateY(0); } }
+
+        .animate-spin-slow { animation: spin 50s linear infinite; }
+        @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-thumb { background: var(--accent-soft); border-radius: 10px; }
+        
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: var(--accent-soft); border-radius: 10px; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3"
+  }
+}
+</script>
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+    <div id="root"></div>
+</body>
+</html>
